@@ -1,0 +1,60 @@
+{
+  "fields": [
+    {
+      "name": "sample_id",
+      "aliases": ["Sample ID", "sample", "样本编号"],
+      "type": "text",
+      "primary_key": true,
+      "description": "Synthetic sample identifier"
+    },
+    {
+      "name": "batch",
+      "aliases": ["Batch", "批次"],
+      "type": "text",
+      "primary_key": true,
+      "description": "Synthetic batch identifier; protects distinct batches from being merged"
+    },
+    {
+      "name": "metric",
+      "aliases": ["Analyte", "metric_name", "指标"],
+      "type": "text",
+      "primary_key": true,
+      "description": "Metric/analyte name for long-format table"
+    },
+    {
+      "name": "value",
+      "aliases": ["Value", "result", "数值"],
+      "type": "numeric",
+      "description": "Measurement value; per-metric target unit and QC bounds come from metric_rules.csv"
+    },
+    {
+      "name": "unit",
+      "aliases": ["Unit", "units", "单位"],
+      "type": "text",
+      "description": "Source unit recorded per row"
+    },
+    {
+      "name": "note",
+      "aliases": ["Note", "notes", "备注"],
+      "type": "text",
+      "description": "Free-text note"
+    },
+    {
+      "name": "glucose",
+      "aliases": ["Glucose", "血糖"],
+      "type": "numeric",
+      "unit": "mg/dL",
+      "target_unit": "mg/dL",
+      "molar_mass": 180.156,
+      "description": "Metric rule anchor for glucose (used in long-format rows; not a separate output column)"
+    },
+    {
+      "name": "hba1c",
+      "aliases": ["HbA1c", "HbA1c (%)"],
+      "type": "numeric",
+      "unit": "%",
+      "target_unit": "%",
+      "description": "Metric rule anchor for HbA1c (used in long-format rows; not a separate output column)"
+    }
+  ]
+}

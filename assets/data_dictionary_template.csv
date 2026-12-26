@@ -1,0 +1,6 @@
+field,aliases,type,unit,target_unit,primary_key,molar_mass,hard_min,hard_max,min,max,lod,loq,missing_codes,invalid_codes,out_of_range_action,description
+sample_id,sample id|sample,text,,,,true,,,,,,,,,,sample identifier / primary key candidate
+batch,batch|batch_id,text,,,,true,,,,,,,,,,batch context; combine with sample_id when present
+glucose,glucose|glucose (mg/dl),numeric,mg/dL,mg/dL,false,180.156,0,600,40,140,5,10,NA|-999,,flag_only,example analyte; replace with your dictionary fields
+hba1c,hba1c|hba1c (%),numeric,%,%,false,,0,20,4,6,,,NA|-999,,flag_only,example analyte; replace with your dictionary fields
+notes,note|comment|remark,text,,,,false,,,,,,,,,,free-text note preserved verbatim

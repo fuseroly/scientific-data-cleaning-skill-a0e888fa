@@ -1,0 +1,28 @@
+{
+  "format": "json",
+  "required_files": [
+    "cleaned_data.csv",
+    "quality_report.json",
+    "issue_log.csv",
+    "result.json"
+  ],
+  "required_fields": [
+    "case_id",
+    "status",
+    "summary",
+    "cleaned_data",
+    "quality_report",
+    "issues",
+    "uncertainty",
+    "sources",
+    "change_log",
+    "self_check"
+  ],
+  "required_columns": [
+    "sample_id",
+    "batch",
+    "glucose",
+    "hba1c"
+  ],
+  "notes": "Synthetic template only: replace required_files/required_fields/required_columns with the actual case output_contract. The runner preserves the original output_contract under result.json.output_contract.raw and records compliance under output_contract.compliance."
+}

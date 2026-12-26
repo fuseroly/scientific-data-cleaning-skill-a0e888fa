@@ -1,0 +1,9 @@
+{
+  "case_id": "synthetic-example-case-001",
+  "title": "Synthetic demonstration case for the scientific-data-cleaning Skill (NOT a formal test case)",
+  "note": "All values in this example are synthetic and are provided only to illustrate the interface and output format.",
+  "output_contract": {
+    "required_files": ["cleaned_data.csv", "quality_report.json", "result.json", "issue_log.csv"],
+    "result_fields": ["case_id", "status", "summary", "cleaned_data", "quality_report", "issues", "uncertainty"]
+  }
+}

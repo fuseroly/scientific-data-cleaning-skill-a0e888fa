@@ -1,0 +1,14 @@
+# Synthetic example data (not a formal case); semicolon-delimited export with deliberately messy cells
+Sample ID;Batch;Analyte;Value;Unit;Note
+S-01; B1 ;Glucose; 95 ;mg/dL;baseline
+s-01;b1;Glucose;95.0;mg/dL;near duplicate of first row
+S-02;B1;Glucose;NA;mg/dL;missing token
+S-03;B1;Glucose;-999;mg/dL;sentinel value
+S-04;B1;Glucose;<5;mg/dL;below LOD
+S-05;B1;Glucose;180;mg/dL;above soft QC max 140
+S-06;B2;Glucose;1,25;g/L;decimal comma and unit conversion
+S-07;B2;Glucose;5.5;mmol/L;molar unit conversion using molar mass
+S-08;B1;HbA1c;5.2;%;first record
+S-08;B1;HbA1c;5.2;%;duplicate record
+S-09;B1;Glucose;90;mg/dL;batch B1 distinct record
+S-09;B2;Glucose;120;mg/dL;batch B2 distinct record

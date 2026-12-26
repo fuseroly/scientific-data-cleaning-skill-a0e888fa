@@ -1,0 +1,4 @@
+metric,target_unit,min,max,hard_min,hard_max,lod,loq,out_of_range_action,missing_codes,molar_mass,conversion_factor,offset,formula,decimals
+Glucose,mg/dL,40,140,0,600,5,10,flag_only,NA|-999,180.156,,,,
+HbA1c,%,4,6,0,20,,,flag_only,NA|-999,,,,,
+ExampleAnalyte,mg/L,0,100,0,500,,,set_blank,NA|-999|ND,,,,,

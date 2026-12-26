@@ -1,0 +1,7 @@
+{
+  "primary_key": ["sample_id", "batch", "metric"],
+  "duplicate_policy": {"keep": "most_complete"},
+  "missing_policy": "no_imputation; leave_missing_blank_and_flag",
+  "outlier_policy": "flag_only",
+  "output_files": ["cleaned_data.csv", "quality_report.json", "issue_log.csv", "result.json"]
+}
